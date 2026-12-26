@@ -2,7 +2,7 @@
 
 A Streamlit web application that predicts whether a student is likely to be placed based on **IQ** and **CGPA**, using a trained **Logistic Regression** model paired with **StandardScaler**.
 
-- **Live Demo:** https://placement-predictor-rwqydkzhp8qfzunmebn8mr.streamlit.app/
+- **Live Demo:** https://placement-predictor-np.streamlit.app/
 - **Repository:** https://github.com/Neeraj-Panchal/placement-predictor
 
 ## Features
