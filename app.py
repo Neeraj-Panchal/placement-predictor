@@ -34,3 +34,16 @@ if st.button("Predict"):
         st.success(f"Placement Hoga{f' ({prob:.1%})' if prob is not None else ''}")
     else:
         st.warning(f"Placement Nahi Hoga{f' ({prob:.1%})' if prob is not None else ''}")
+
+st.caption("Built by Neeraj Panchal • Logistic Regression + StandardScaler")
+
+with st.sidebar:
+    st.markdown("### About")
+    st.write("Placement prediction app trained on IQ and CGPA.")
+    st.markdown("[GitHub Repository](https://github.com/Neeraj-Panchal/placement-predictor)")
+
+st.markdown("---")
+st.markdown(
+    "Made by **Neeraj Panchal** · "
+    "[GitHub](https://github.com/Neeraj-Panchal/placement-predictor)"
+)
